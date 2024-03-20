@@ -1,7 +1,4 @@
-# v0.0.15
-- Added X
-- removed Z
-- etc.
-
-# v0.0.14
-(Test)
+# v1.0.1
+- Added UCP2 installation detection
+- Config Editor: Improved padding of GroupBox UI elements
+- Installer picture fixed
