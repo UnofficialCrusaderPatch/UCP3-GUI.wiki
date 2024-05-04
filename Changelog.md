@@ -1,3 +1,16 @@
+# v1.0.2
+Bugs fixed:
+- Newly activated extension now jumps to the top of the priority list. TODO: improve this so it does not jump to a different place when another extension is activated
+- Fixed an issue due to which graphics Api replacer options were shown as disabled always
+- Added option to autosave configuration when launching (default true)
+- Addressed major bug when using the AI Swapper and a custom AI configuration leading to the AI configuration not being applied at all.
+- Disabled install buttons if no game folder is selected
+- Removed unnecessary popup when Stronghold Crusader Extreme exe file was missing (misreport about UCP2 could not have been detected)
+
+Coming soon:
+- Better reporting when a higher priority extension overrides the settings of a lower priority extension
+- Better activated extension ordering (no jumping around of extensions)
+
 # v1.0.1
 - Added UCP2 installation detection
 - Config Editor: Improved padding of GroupBox UI elements
