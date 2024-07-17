@@ -1,3 +1,14 @@
+# v1.0.3
+Bugs fixed:
+- The order of explicitly activated extensions and dependencies were going out sync. This has been fixed.
+
+New feature:
+- Warning icon with some explanation in a modal window about conflicts occurring in the preferred configuration.
+
+Coming soon:
+- Fix bug with `required` values not being set to override suggested values from higher priority extensions.
+- Better information about conflicts.
+
 # v1.0.2
 Bugs fixed:
 - Newly activated extension now jumps to the top of the priority list. TODO: improve this so it does not jump to a different place when another extension is activated
