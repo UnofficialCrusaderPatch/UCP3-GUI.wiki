@@ -1,3 +1,7 @@
+# v1.0.4
+A critical bug in the underlying framework (tauri) caused issues upon uninstalling, removing more files than necessary.
+This version includes a patch to that bug.
+
 # v1.0.3
 Bugs fixed:
 - The order of explicitly activated extensions and dependencies were going out sync. This has been fixed.
