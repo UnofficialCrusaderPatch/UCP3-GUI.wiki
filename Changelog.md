@@ -1,3 +1,8 @@
+# v1.0.5
+- Includes the new Store tab, which permits downloading newly released content from our GitHub repos.
+- Customisations tab: Moved carets to the left
+- Added MSVC x86 redistributable installer into the GUI installer.
+
 # v1.0.4
 A critical bug in the underlying framework (tauri) caused issues upon uninstalling, removing more files than necessary.
 This version includes a patch to that bug.
