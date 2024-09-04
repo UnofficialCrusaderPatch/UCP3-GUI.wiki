@@ -2,6 +2,7 @@
 - Includes the new Store tab, which permits downloading newly released content from our GitHub repos.
 - Customisations tab: Moved carets to the left
 - Added MSVC x86 redistributable installer into the GUI installer.
+- Description windows to view extension information now have scaled images (100% max width).
 
 # v1.0.4
 A critical bug in the underlying framework (tauri) caused issues upon uninstalling, removing more files than necessary.
