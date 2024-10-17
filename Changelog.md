@@ -1,3 +1,8 @@
+# v1.0.6
+- Added News to the GUI Overview tab, presenting news as defined [here](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch/blob/main/NEWS.md)
+- Changed the way localization works, removing a dependency on i18next
+- Improved the way extensions are activated: retains order of what was already activated.
+
 # v1.0.5
 - Includes the new Store tab, which permits downloading newly released content from our GitHub repos.
 - Customisations tab: Moved carets to the left
