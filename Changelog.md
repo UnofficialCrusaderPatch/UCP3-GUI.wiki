@@ -1,3 +1,11 @@
+# v1.0.7
+* Remove the need for a full GUI refresh.
+* Improve Store tab by including explicit filter buttons
+* Better framework update notification
+* Feature: search bar for customisations tab
+* Add testing using vitest
+* Improve order of operations when extensions state is set
+
 # v1.0.6
 - Added News to the GUI Overview tab, presenting news as defined [here](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch/blob/main/NEWS.md)
 - Changed the way localization works, removing a dependency on i18next
