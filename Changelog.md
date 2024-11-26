@@ -6,6 +6,11 @@
 - Add testing using vitest
 - Improve order of operations when extensions state is set
 - Include Linux builds
+- Improve Launch tab by including UI elements for command line options
+- Launch options values are now saved
+- Removed bug that didn't clear dirty state atom after extension update and reloading
+- Introduced repair options to configuration importing
+- More robust full import
 
 # v1.0.6
 - Added News to the GUI Overview tab, presenting news as defined [here](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch/blob/main/NEWS.md)
