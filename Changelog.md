@@ -3,6 +3,10 @@
 - Fixes 0% progression on Store downloads
 - Fixes extensions deactivatability despite it being a dependency
 - Fixes updated extension listed as inactive while a different version is active
+- Fixes GUI freezes when warnings occur at GUI load time
+
+# v1.0.9
+- Fix GUI freezing bugs
 
 # v1.0.7
 - Remove the need for a full GUI refresh.
