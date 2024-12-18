@@ -1,3 +1,18 @@
+# v1.0.11
+- Fixes bug with required config values being mistakenly overridden by suggested config values
+- Fixes bug affecting first time users receiving first time use extensions missing error, before ucp was even installed
+- Add French translations
+- Most recent viewed tab is persisted across restarts
+- Make Launch tab options display only when UCP is installed
+- Disable instead of hide tabs that aren't relevant yet
+- Restyled News highlights
+- Fixed wrong popup message
+- Add hourly check for GUI updates
+- Show author and size of extension properly
+- Give deprecated extensions an icon when uninstalled
+- Fix urls not being opened in the default browser
+- Add Troubleshooting modal window
+
 # v1.0.10
 - Fixes bug with false report of wrong order of extensions
 - Fixes 0% progression on Store downloads
