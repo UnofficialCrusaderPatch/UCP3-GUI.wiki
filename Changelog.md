@@ -1,3 +1,10 @@
+# v1.0.12
+- Fixes bug in GUI Setup that misses the installation for our required version of Microsoft Visual C++ Redistributable (x86) leading to game not launching.
+- Fixes issue with scope permissions on linux builds.
+- Improve extension modification experience by permitting to configure files included in the plugin being modified.
+- Add feedback toast for when the game is guessed to not have launched (vc redist missing?)
+- Does not hide Launch options in Launch tab so strictly anymore.
+
 # v1.0.11
 - Fixes bug with required config values being mistakenly overridden by suggested config values
 - Fixes bug affecting first time users receiving first time use extensions missing error, before ucp was even installed
