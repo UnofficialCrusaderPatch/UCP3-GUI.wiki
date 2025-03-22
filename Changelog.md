@@ -1,3 +1,8 @@
+# v1.0.13
+- Avoid use of toReversed() in typescript code as it is not supported on Win < 10
+- Fixed bug with missing dependencies leading to a blank screen of death
+- Updated npm packages to reduce risk of vulnerabilities
+
 # v1.0.12
 - Fixes bug in GUI Setup that misses the installation for our required version of Microsoft Visual C++ Redistributable (x86) leading to game not launching.
 - Fixes issue with scope permissions on linux builds.
