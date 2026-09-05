@@ -2,9 +2,15 @@
 
 Unreleased — release preparation in progress.
 
+## Added
+
+- **GUI readability:** Scale all GUI content, custom menus and dialogs from 100% to 200% in 10% steps using Ctrl+scroll or Ctrl+Plus/Minus. Ctrl+0 resets the scale, which is remembered across restarts. ([PR #366](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/366))
+
 ## Fixed
 
 - Removing an AI selection in the AI Swapper submenu now also clears its runtime configuration and restores the applicable plugin defaults. Previously, the removed AI could still load in-game despite disappearing from the submenu. ([GUI PR #362](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/362), [AI Swapper issue #13](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/13))
+
+- **Window resizing:** Restore resizing from the top edge and upper corners without interfering with titlebar dragging. ([PR #367](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/367))
 
 ## Planned changes — pending merge
 
@@ -12,9 +18,6 @@ These changes are proposed for the next GUI release and are not yet merged or av
 
 - **Fresh installations:** Download the newest compatible versions of the included mods from the Store, with bundled versions as an offline fallback. Existing setups stay unchanged. First-use defaults select the newest installed version using proper version-number ordering. ([PR #364](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/364))
 - **Disabling AI packs:** Warn about affected AI selections and remove references to the disabled pack. The next selected AI takes over, or plugin/game defaults are restored, without reopening AI Swapper. Cancelling keeps the configuration unchanged. ([PR #365](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/365), [issue #320](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/320))
-
-- **GUI readability:** Scale all GUI content, custom menus and dialogs from 100% to 200% in 10% steps using Ctrl+scroll or Ctrl+Plus/Minus. Ctrl+0 resets the scale, which is remembered across restarts. ([PR #366](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/366))
-- **Window resizing:** Restore resizing from the top edge and upper corners without interfering with titlebar dragging. ([PR #367](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/367))
 
 ## Added — AI Swapper 1.3.0
 
