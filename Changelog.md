@@ -13,6 +13,9 @@ These changes are proposed for the next GUI release and are not yet merged or av
 - **Fresh installations:** Download the newest compatible versions of the included mods from the Store, with bundled versions as an offline fallback. Existing setups stay unchanged. First-use defaults select the newest installed version using proper version-number ordering. ([PR #364](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/364))
 - **Disabling AI packs:** Warn about affected AI selections and remove references to the disabled pack. The next selected AI takes over, or plugin/game defaults are restored, without reopening AI Swapper. Cancelling keeps the configuration unchanged. ([PR #365](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/365), [issue #320](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/320))
 
+- **GUI readability:** Scale all GUI content, custom menus and dialogs from 100% to 200% in 10% steps using Ctrl+scroll or Ctrl+Plus/Minus. Ctrl+0 resets the scale, which is remembered across restarts. ([PR #366](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/366))
+- **Window resizing:** Restore resizing from the top edge and upper corners without interfering with titlebar dragging. ([PR #367](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/367))
+
 ## Added — AI Swapper 1.3.0
 
 AI Swapper 1.3.0 is now published in the UCP 3.0.7 extensions store. The separate GUI removal fix above remains part of the upcoming GUI release. ([Menu PR #14](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/14), [native build fix #15](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/15), [store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.7))
