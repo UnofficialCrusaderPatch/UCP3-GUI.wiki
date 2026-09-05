@@ -1,3 +1,15 @@
+# v1.0.16
+
+Unreleased — release preparation in progress.
+
+## Fixed
+
+- Removing an AI selection in the AI Swapper submenu now also clears its runtime configuration and restores the applicable plugin defaults. Previously, the removed AI could still load in-game despite disappearing from the submenu. ([GUI PR #362](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/362), [AI Swapper issue #13](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/13))
+
+## Planned, pending review and integration
+
+- A compact AI Swapper menu based on Monsterfisch's card-layout proposal, with inline component selection and required/suggested controls. A local interactive design preview is under review; production integration and testing in both the GUI and AI Swapper extension remain outstanding. Inclusion in this release is not yet confirmed. ([Design proposal](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/220#issuecomment-2171449602), [required/suggested proposal](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/243))
+
 # v1.0.13
 - Avoid use of toReversed() in typescript code as it is not supported on Win < 10
 - Fixed bug with missing dependencies leading to a blank screen of death
