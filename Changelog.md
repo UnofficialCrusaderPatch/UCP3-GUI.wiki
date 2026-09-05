@@ -1,41 +1,32 @@
 # v1.0.16
 
-Unreleased — release preparation in progress.
+Unreleased.
 
-## Added
+- Compact tables for troop choices and resource amounts in updated modules. Related options can collapse with their description. ([#368](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/368))
+- Creator mode: mark settings or whole groups as required or suggested. Hover over a changed setting's marker to reset it. ([#369](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/369))
+- Enlarge the GUI with Ctrl+scroll or Ctrl+Plus/Minus, from 100% to 200%. Ctrl+0 resets the size; your choice is remembered. ([#366](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/366))
+- Resize the window from its top edge and upper corners again. ([#367](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/367))
+- Removing an AI selection now also removes it from the game configuration. ([#362](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/362))
+- Disabling an AI pack warns about affected selections and updates them immediately. Cancelling keeps your choices. ([#365](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/365))
 
-- **Creator controls:** Require or suggest individual settings or whole groups using compact lock controls. Modified settings show a blue marker with reset on hover. ([PR #369](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/369))
+The updated AIV Troop Behaviour and Starting Troops/Resources modules are separate downloads. Their new tables require GUI 1.0.16.
 
-- **GUI readability:** Scale all GUI content, custom menus and dialogs from 100% to 200% in 10% steps using Ctrl+scroll or Ctrl+Plus/Minus. Ctrl+0 resets the scale, which is remembered across restarts. ([PR #366](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/366))
+## Proposed, not included yet
 
-## Fixed
+- Download the newest compatible mods on fresh installations. ([#364](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/364))
 
-- Removing an AI selection in the AI Swapper submenu now also clears its runtime configuration and restores the applicable plugin defaults. Previously, the removed AI could still load in-game despite disappearing from the submenu. ([GUI PR #362](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/362), [AI Swapper issue #13](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/13))
+## Separate module releases
 
-- **Window resizing:** Restore resizing from the top edge and upper corners without interfering with titlebar dragging. ([PR #367](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/367))
+**AI Swapper 1.3.0** is available in the UCP 3.0.7 Store.
 
-## Planned changes — pending merge
+- Browse and search AI cards by name, pack or author, and see which AI supplies each component.
+- Change suggested selections, keep required choices locked, and reset a slot to its defaults.
+- Translated menus and descriptions in all nine GUI languages.
+- Clearer errors for missing portraits or invalid AI information.
 
-These changes are proposed for the next GUI release and are not yet merged or available in a released GUI.
+([Menu #14](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/14), [build fix #15](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/15))
 
-- **Fresh installations:** Download the newest compatible versions of the included mods from the Store, with bundled versions as an offline fallback. Existing setups stay unchanged. First-use defaults select the newest installed version using proper version-number ordering. ([PR #364](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/364))
-- **Disabling AI packs:** Warn about affected AI selections and remove references to the disabled pack. The next selected AI takes over, or plugin/game defaults are restored, without reopening AI Swapper. Cancelling keeps the configuration unchanged. ([PR #365](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/365), [issue #320](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/320))
-
-## Added — AI Swapper 1.3.0
-
-AI Swapper 1.3.0 is now published in the UCP 3.0.7 extensions store. The separate GUI removal fix above remains part of the upcoming GUI release. ([Menu PR #14](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/14), [native build fix #15](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/15), [store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.7))
-
-- A compact AI overview and searchable cards replace nested dialogs, based on Monsterfisch's design. Click a card to add an AI at the highest priority and see which AI supplies each component. ([Completed menu issue #4](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/4))
-- Customize suggested plugin selections without editing the plugin itself. Required settings stay locked; resetting a slot restores plugin/game defaults. Sword controls cycle through enabled, inherit and deactivated.
-- Find AIs by name, pack or author, or use **Active** to show only AIs assigned to the current slot. The menu reuses UCP's fonts, sword controls and chain scrollbar, with reserved scrollbar space to keep card widths stable.
-- Language dropdowns show the actual selected language. The menu and module descriptions now support all nine GUI languages: English, German, French, Russian, Hungarian, Turkish, Chinese, Spanish and Persian.
-- AI metadata and custom portraits continue to load dynamically from active plugins. Malformed metadata now produces a visible diagnostic instead of preventing the menu from opening; failed portraits can be retried. ([Completed metadata issue #5](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/5))
-
-## AI Swapper 1.4.0 ? merged, not yet released
-
-- Require or suggest individual AI components, a whole slot, or all slots. Save keeps these choices; Close discards unsaved changes. Requires the new GUI Creator controls. ([AI Swapper PR #16](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/16))
-
-Broader GUI usability proposals remain separate work. ([Design discussion #220](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/220))
+**AI Swapper 1.4.0** is merged but not released. Creators can require or suggest individual AI components, a whole slot, or all slots. Requires GUI 1.0.16. ([#16](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/16))
 
 # v1.0.13
 - Avoid use of toReversed() in typescript code as it is not supported on Win < 10
