@@ -1,15 +1,24 @@
 # v1.0.16
 
-Unreleased.
+Released 5 September 2026.
 
 - Compact tables for troop choices and resource amounts in updated modules. Related options can collapse with their description. ([#368](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/368))
 - Creator mode: mark settings or whole groups as required or suggested. Hover over a changed setting's marker to reset it. ([#369](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/369))
 - Enlarge the GUI with Ctrl+scroll or Ctrl+Plus/Minus, from 100% to 200%. Ctrl+0 resets the size; your choice is remembered. ([#366](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/366))
 - Resize the window from its top edge and upper corners again. ([#367](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/367))
 - Removing an AI selection now also removes it from the game configuration. ([#362](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/362))
+- Show the reset bin only for settings you have explicitly changed. ([#371](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/371))
 - Disabling an AI pack warns about affected selections and updates them immediately. Cancelling keeps your choices. ([#365](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/365))
 
 The updated AIV Troop Behaviour and Starting Troops/Resources modules are separate downloads. Their new tables require GUI 1.0.16.
+
+## New modules in the 3.0.7 Store
+
+- **AIV Troop Behaviour 0.2.0:** corrected troop positions, compact Defend/Dig and Hold/Patrol choices, and per-AI AIC overrides. Requires GUI 1.0.16.
+- **Hop Farm Counting Fix 0.1.1:** hop farms count towards the AI farm limit.
+- **Auto Market 1.1.0:** multiplayer fixes; please test and report remaining issues.
+
+The Starting Troops/Resources table update is still awaiting its module release.
 
 ## Proposed, not included yet
 
