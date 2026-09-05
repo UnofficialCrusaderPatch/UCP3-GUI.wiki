@@ -6,7 +6,14 @@ Unreleased — release preparation in progress.
 
 - Removing an AI selection in the AI Swapper submenu now also clears its runtime configuration and restores the applicable plugin defaults. Previously, the removed AI could still load in-game despite disappearing from the submenu. ([GUI PR #362](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/362), [AI Swapper issue #13](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/13))
 
-## Added ? AI Swapper 1.3.0
+## Planned changes — pending merge
+
+These changes are proposed for the next GUI release and are not yet merged or available in a released GUI.
+
+- **Fresh installations:** Download the newest compatible versions of the included mods from the Store, with bundled versions as an offline fallback. Existing setups stay unchanged. First-use defaults select the newest installed version using proper version-number ordering. ([PR #364](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/364))
+- **Disabling AI packs:** Warn about affected AI selections and remove references to the disabled pack. The next selected AI takes over, or plugin/game defaults are restored, without reopening AI Swapper. Cancelling keeps the configuration unchanged. ([PR #365](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/365), [issue #320](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/320))
+
+## Added — AI Swapper 1.3.0
 
 AI Swapper 1.3.0 is now published in the UCP 3.0.7 extensions store. The separate GUI removal fix above remains part of the upcoming GUI release. ([Menu PR #14](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/14), [native build fix #15](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/15), [store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.7))
 
