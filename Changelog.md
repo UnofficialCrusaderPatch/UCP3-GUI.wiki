@@ -4,6 +4,8 @@ Unreleased — release preparation in progress.
 
 ## Added
 
+- **Creator controls:** Require or suggest individual settings or whole groups using compact lock controls. Modified settings show a blue marker with reset on hover. ([PR #369](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/369))
+
 - **GUI readability:** Scale all GUI content, custom menus and dialogs from 100% to 200% in 10% steps using Ctrl+scroll or Ctrl+Plus/Minus. Ctrl+0 resets the scale, which is remembered across restarts. ([PR #366](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/366))
 
 ## Fixed
@@ -29,7 +31,11 @@ AI Swapper 1.3.0 is now published in the UCP 3.0.7 extensions store. The separat
 - Language dropdowns show the actual selected language. The menu and module descriptions now support all nine GUI languages: English, German, French, Russian, Hungarian, Turkish, Chinese, Spanish and Persian.
 - AI metadata and custom portraits continue to load dynamically from active plugins. Malformed metadata now produces a visible diagnostic instead of preventing the menu from opening; failed portraits can be retried. ([Completed metadata issue #5](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/5))
 
-The broader GUI usability proposals and controls for authoring required/suggested settings remain separate work. ([Design discussion #220](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/220), [qualifier controls #243](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/243))
+## AI Swapper 1.4.0 ? merged, not yet released
+
+- Require or suggest individual AI components, a whole slot, or all slots. Save keeps these choices; Close discards unsaved changes. Requires the new GUI Creator controls. ([AI Swapper PR #16](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/16))
+
+Broader GUI usability proposals remain separate work. ([Design discussion #220](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/220))
 
 # v1.0.13
 - Avoid use of toReversed() in typescript code as it is not supported on Win < 10
