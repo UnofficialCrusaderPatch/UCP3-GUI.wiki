@@ -8,7 +8,7 @@ Unreleased — release preparation in progress.
 
 ## Added ? AI Swapper 1.3.0
 
-The redesigned AI Swapper is merged for the next release. The 1.3.0 module package has not yet been published. ([Merged PR #14](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/14))
+AI Swapper 1.3.0 is now published in the UCP 3.0.7 extensions store. The separate GUI removal fix above remains part of the upcoming GUI release. ([Menu PR #14](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/14), [native build fix #15](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/15), [store release](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store/releases/tag/v3.0.7))
 
 - A compact AI overview and searchable cards replace nested dialogs, based on Monsterfisch's design. Click a card to add an AI at the highest priority and see which AI supplies each component. ([Completed menu issue #4](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/4))
 - Customize suggested plugin selections without editing the plugin itself. Required settings stay locked; resetting a slot restores plugin/game defaults. Sword controls cycle through enabled, inherit and deactivated.
