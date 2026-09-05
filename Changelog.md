@@ -6,9 +6,17 @@ Unreleased — release preparation in progress.
 
 - Removing an AI selection in the AI Swapper submenu now also clears its runtime configuration and restores the applicable plugin defaults. Previously, the removed AI could still load in-game despite disappearing from the submenu. ([GUI PR #362](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/362), [AI Swapper issue #13](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/13))
 
-## Planned, pending review and integration
+## Added ? AI Swapper 1.3.0
 
-- A compact AI Swapper menu based on Monsterfisch's card-layout proposal, with inline component selection and required/suggested controls. A local interactive design preview is under review; production integration and testing in both the GUI and AI Swapper extension remain outstanding. Inclusion in this release is not yet confirmed. ([Design proposal](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/220#issuecomment-2171449602), [required/suggested proposal](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/243))
+The redesigned AI Swapper is merged for the next release. The 1.3.0 module package has not yet been published. ([Merged PR #14](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/pull/14))
+
+- A compact AI overview and searchable cards replace nested dialogs, based on Monsterfisch's design. Click a card to add an AI at the highest priority and see which AI supplies each component. ([Completed menu issue #4](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/4))
+- Customize suggested plugin selections without editing the plugin itself. Required settings stay locked; resetting a slot restores plugin/game defaults. Sword controls cycle through enabled, inherit and deactivated.
+- Find AIs by name, pack or author, or use **Active** to show only AIs assigned to the current slot. The menu reuses UCP's fonts, sword controls and chain scrollbar, with reserved scrollbar space to keep card widths stable.
+- Language dropdowns show the actual selected language. The menu and module descriptions now support all nine GUI languages: English, German, French, Russian, Hungarian, Turkish, Chinese, Spanish and Persian.
+- AI metadata and custom portraits continue to load dynamically from active plugins. Malformed metadata now produces a visible diagnostic instead of preventing the menu from opening; failed portraits can be retried. ([Completed metadata issue #5](https://github.com/UnofficialCrusaderPatch/extension-aiSwapper/issues/5))
+
+The broader GUI usability proposals and controls for authoring required/suggested settings remain separate work. ([Design discussion #220](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/220), [qualifier controls #243](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/issues/243))
 
 # v1.0.13
 - Avoid use of toReversed() in typescript code as it is not supported on Win < 10
