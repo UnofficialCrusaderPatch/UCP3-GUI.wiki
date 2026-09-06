@@ -1,12 +1,6 @@
-# v1.0.17
+# v1.0.17 (withdrawn)
 
-Released 6 September 2026.
-
-- Click a selected troop-table box again to clear its pair and use game behaviour. Each pair allows one choice or none. ([#374](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/374))
-- Keep the reset bin visible while moving the pointer onto it. ([#373](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/373))
-- Recognize existing compatible Visual C++ runtimes during Windows installation.
-
-**AIV Troop Behaviour 0.2.2** explains Defend/Dig and Hold/Patrol in all nine languages. Update the GUI first, then download the module from the 3.0.7 Store.
+Withdrawn 6 September 2026. GUI 1.0.16 remains the stable release. Click-to-clear has been reverted in source; AIV Troop Behaviour 0.2.3 uses the existing Reset behaviour and requires no new GUI release. Already installed 1.0.17 copies are not automatically downgraded.
 
 # v1.0.16
 
@@ -24,13 +18,15 @@ The updated AIV Troop Behaviour and Starting Troops/Resources modules are separa
 
 ## New modules in the 3.0.7 Store
 
-- **AIV Troop Behaviour 0.2.0:** corrected troop positions, compact Defend/Dig and Hold/Patrol choices, and per-AI AIC overrides. Requires GUI 1.0.16.
-- **Hop Farm Counting Fix 0.1.1:** hop farms count towards the AI farm limit.
+- **AIV Troop Behaviour 0.2.3:** corrected troop positions, compact Defend/Dig and Hold/Patrol choices, and per-AI AIC overrides. The latest patch briefly explains the choices in all nine languages. Each pair allows one choice or none; Reset restores game defaults. Requires GUI 1.0.16.
+- **Hop Farm Counting Fix 0.1.2:** hop farms count towards the AI farm limit.
 - **Auto Market 1.1.0:** multiplayer fixes; please test and report remaining issues.
 
 The Starting Troops/Resources table update is still awaiting its module release.
 
 ## Proposed, not included yet
+
+- Keep the reset bin visible while moving onto it. Merged in source, awaiting a future GUI release. ([#373](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/373))
 
 - Download the newest compatible mods on fresh installations. ([#364](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/364))
 
