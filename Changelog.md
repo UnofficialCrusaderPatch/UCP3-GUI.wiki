@@ -1,3 +1,13 @@
+# v1.0.17
+
+Released 6 September 2026.
+
+- Click a selected troop-table box again to clear its pair and use game behaviour. Each pair allows one choice or none. ([#374](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/374))
+- Keep the reset bin visible while moving the pointer onto it. ([#373](https://github.com/UnofficialCrusaderPatch/UCP3-GUI/pull/373))
+- Recognize existing compatible Visual C++ runtimes during Windows installation.
+
+**AIV Troop Behaviour 0.2.2** explains Defend/Dig and Hold/Patrol in all nine languages. Update the GUI first, then download the module from the 3.0.7 Store.
+
 # v1.0.16
 
 Released 5 September 2026.
