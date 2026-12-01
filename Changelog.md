@@ -1,6 +1,30 @@
-# v1.0.17 (withdrawn)
+# v1.0.17
 
-Withdrawn 6 September 2026. GUI 1.0.16 remains the stable release. Click-to-clear has been reverted in source; AIV Troop Behaviour 0.2.3 uses the existing Reset behaviour and requires no new GUI release. Already installed 1.0.17 copies are not automatically downgraded.
+Released 1 December 2026, together with framework 3.0.8.
+
+## Store and extensions
+- Search extensions by name, description and translated tags, and filter by tags.
+- Choose one configuration from an extension family. A switch shows what changes first.
+- Uninstall extensions from the Store even while they are active. The review lists what goes with them and can remove dependencies nothing else uses.
+- Extension details show dependency and dependent trees, with a link to the Store repository.
+- Descriptions can link pages, colour text and show images from the extension package.
+
+## Settings and saved games
+- When an extension requires a different value for one of your settings, the launcher applies it and shows each change as old → new.
+- Before you deactivate, uninstall or upgrade away a module your saved games depend on, the launcher names it and asks first.
+- Loading a saved configuration keeps nested settings.
+- If a saved setup can't be loaded, Save before launch leaves the file alone.
+
+## Installation and folders
+- New installations start with UCP3 Basics + Fixes from the Store, updated to the newest compatible versions.
+- The Content tab opens the ucp folder or reveals any installed extension.
+- Allow Multiple Games starts another game instance (framework 3.0.8).
+- The update notice shows once per session and links to the downloads.
+- The Debian package declares its OpenSSL 3 and glibc requirements.
+
+## Fixes
+- The reset bin stays visible while you move onto it.
+- Slider fixes and updated translations.
 
 # v1.0.16
 
