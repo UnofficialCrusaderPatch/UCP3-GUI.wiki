@@ -1,3 +1,18 @@
+# v1.0.18
+
+Released 2 December 2026.
+
+## Faster start and Reload
+- The launcher builds the content search on the first text search instead of at start.
+- Turning an extension on or off keeps the content list instead of rebuilding it.
+- Closed Customisations sections, Store removal checks and other languages' texts load when they are shown.
+
+## Store and extensions
+- An installed extension with a newer Store version shows "Update available" on its Content row. One click installs it with its dependencies and switches to it, keeping its load-order position and your settings.
+
+## For maintainers
+- A manual workflow publishes a framework release to the framework auto-updater feed.
+
 # v1.0.17
 
 Released 1 December 2026, together with framework 3.0.8.
