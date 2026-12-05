@@ -1,3 +1,15 @@
+# v1.0.19
+
+Released 5 December 2026.
+
+## Store and extensions
+- After an update, an option on the Store tab (on by default) removes installed versions that the saved profile no longer uses, once a newer version of the same extension is installed and no other package needs them. A short warning lists them first; Cancel keeps them. A version ticked "Keep" there, or "Keep this version" in the Store, stays.
+
+## Launcher
+- Sword checkboxes line up by their box everywhere; config-table radio boxes are centred in their cells. The search option reads "Whole words".
+- The launcher updates itself in the folder it runs from, so a moved install updates in place.
+- A game folder without its own game data path launches with the default one, not with the path of the folder opened before.
+
 # v1.0.18
 
 Released 2 December 2026.
