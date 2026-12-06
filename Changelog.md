@@ -1,3 +1,21 @@
+# v1.0.20
+
+Released 6 December 2026.
+
+## Store and extensions
+- Old versions are removed right after an update, no longer at Apply or before launch: an update from the Content tab, or a newer version installed in the Store, offers the removal at once.
+- The removal dialog uses the launcher's frame, parchment list and sword checkboxes, with Keep per version, "Don't show this again" and the switch to turn removal off.
+- When the update replaced a version the saved profile still names, the profile is saved before that version is deleted.
+- Removing old versions no longer freezes the launcher; its progress shows in the status bar.
+- Showing installed content in the Store no longer freezes the launcher. On large installs the installed content and the removal dialog appear at once: the checks reuse their results across installs and run in the background.
+
+## Launcher
+- Texts that showed raw keys or `[object Object]` now come from the language files, in all nine languages; texts no screen uses are gone.
+- The Launch switch reads "Hide launch options" while the options are open, and the footer's version labels show the full version on hover.
+- A slider choice that a plugin requires (such as `ai_addattack`) can no longer be switched.
+- Arrow keys move the choice in radio lists and slider choices, Reset restores a slider choice's default number, two slider choices with the same choice names no longer clear each other, and keyboard and touch changes on a slider choice are saved.
+- Checkboxes, the Apply buttons, OK/Cancel dialogs and UCP2 option frames share one look; the Launch console and security checkboxes have names for screen readers.
+
 # v1.0.19
 
 Released 5 December 2026.
