@@ -1,3 +1,19 @@
+# v1.0.21
+
+Released 9 December 2026.
+
+## Store and extensions
+- "Update all" in the Store and Content tabs installs every available update in one go: one confirmation lists them, then one notice says what was installed. "Remove old versions after an update" still applies.
+- An update on a Content row is a green download arrow with the new version on one line, so the name keeps its room; hover or focus it for what it does.
+- "Remove old versions after an update" also removes older versions the Store no longer lists, and does so for every extension, not only the ones just updated, so versions left behind by earlier updates are removed at the next update. Content the Store has never offered stays untouched.
+- The Store lists each extension once, at its newest version. When the Store offers other versions, the arrow on its row lists them; select one to read about it and install it.
+- A module's family row in the Content tab shows the version of the family choice its Activate button turns on, with that version's update hint.
+
+## Launcher
+- "Loaded settings changed" appears only when a value you saved was changed or removed. Settings your saved profile doesn't have yet, such as new options after an extension update, are filled in silently and written at the next Apply or Save. The dialog's text says what happened.
+- Every dialog, toast, tooltip and text field uses the launcher's frame, colours, font and buttons; no white boxes remain. The recent game folders list is dark like the rest of the launcher.
+- Customisations no longer shows raw `{{keys}}`: an option's texts come from the extension that owns it, even when a plugin declares it, and shared category names such as AI, Improvements or Bugfixes come from the launcher in all nine languages.
+
 # v1.0.20
 
 Released 6 December 2026.
